@@ -22,6 +22,3 @@ Bu layihə işçi məlumatlarını idarə edən sadə serveri nümayiş etdirir.
 - **Node.js** 
 - **Express.js**
 - **JSON** 
-
-
-## Layihə Struktur
